@@ -1,0 +1,13 @@
+# Standard ignore patterns
+.DS_Store
+Thumbs.db
+node_modules/
+.env
+.vscode/
+.idea/
+.history/
+*.log
+
+# Project specific
+socrates_history.json
+api_key.txt
